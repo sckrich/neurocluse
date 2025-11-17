@@ -1,0 +1,63 @@
+Django==4.2.7
+djangorestframework==3.14.0
+django-cors-headers==4.3.1
+drf-yasg==1.21.7
+python-telegram-bot==20.7
+requests==2.31.0
+python-decouple==3.8
+Pillow==10.1.0
+pdfplumber==0.9.0
+python-docx==1.1.0
+openpyxl==3.1.2
+celery==5.3.4
+redis==5.0.1
+psycopg2-binary==2.9.9
+gunicorn==21.2.0
+whitenoise==6.6.0
+python-magic==0.4.27
+
+# Основные зависимости
+setuptools>=65.0.0
+wheel>=0.37.0
+
+# Django и основные компоненты
+Django==4.2.7
+djangorestframework==3.14.0
+django-cors-headers==4.3.1
+
+# API документация
+drf-yasg==1.21.7
+
+# Telegram бот
+python-telegram-bot==20.7
+
+# HTTP запросы
+requests==2.31.0
+
+# Конфигурация
+python-decouple==3.8
+
+# Обработка изображений
+Pillow==10.1.0
+
+# Обработка файлов
+pdfplumber==0.9.0
+python-docx==1.1.0
+openpyxl==3.1.2
+
+# Асинхронные задачи
+celery==5.3.4
+redis==5.0.1
+
+# База данных
+psycopg2-binary==2.9.9
+
+# Production сервер
+gunicorn==21.2.0
+whitenoise==6.6.0
+
+# Определение типов файлов
+python-magic==0.4.27
+
+# Асинхронность для Django
+asgiref==3.7.2
